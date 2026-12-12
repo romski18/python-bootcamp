@@ -1,6 +1,6 @@
 # TODO: Ask the user for an integer input
 number = int(input("Pick a number: "))
-
+total = number
 # TODO: Print the multiplication table for that number
 """
 Example:
@@ -17,3 +17,13 @@ number = 3
 3 x 9 = 27
 3 x 10 = 30
 """
+
+for i in range(number):
+
+
+total = expense_1 + expense_2 + expense_3
+print("total:", total)
+
+# TODO: Format this part using f-strings
+# print(expense_1, "+", expense_2, "+", expense_3, "=", total)
+print(f"{expense_1}+{expense_2}+{expense_3}={total}")
