@@ -9,3 +9,9 @@ binary_a = binary_a[2:]
 # TODO: Create the binary for 'hahaha'
 binary = []
 print(binary)
+
+
+response = input("Proceed: ")
+valid_options = ("Yes", "yes", "y")
+if response in valid_options:
+    print("Proceeding")

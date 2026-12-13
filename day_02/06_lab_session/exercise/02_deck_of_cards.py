@@ -1,17 +1,34 @@
 def create_deck():
     """TODO: Return a list of 52 strings containing a standard deck"""
+    ranks = ('A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K')
+    suits = ("Hearts", "Diamonds", "Clubs", "Spades")
+    cards = []
+
+    for rank in ranks:
+        for suit in suits:
+            card = f"{rank} of {suit}"
+            cards.append(card)
+
+    return cards
 
 
 def draw_top(deck):
     """TODO: Remove and return one card from the start of the deck"""
+    card = deck.pop(0)
+    return card
 
 
 def draw_bottom(deck):
     """TODO: Remove and return one card from the end of the deck"""
+    card = deck.pop(-1)
+    return card
+
 
 
 def draw_random(deck):
     """TODO: Remove and return one random card from the deck"""
+    card = deck.pop(
+
 
 
 def show(deck):
@@ -36,3 +53,7 @@ def load(filename) -> list[str]:
 
 def save(deck, filename):
     """Challenge: TODO: Saves a list of cards into a file (retrievable with load)"""
+
+
+
+print(create_deck())

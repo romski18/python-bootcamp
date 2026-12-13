@@ -4,6 +4,7 @@ days = 92.5
 speed = distance_km / (days * 24)
 completion = 0.35123
 
+
 print(" Mission Log ")
 print(f"Mission: {mission}")
 print(f"Distance: {distance_km} km")

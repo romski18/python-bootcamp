@@ -16,4 +16,12 @@ cards = []
     ...
 """
 
-print(cards)
+for rank in ranks:
+     for suit in suits:
+         card = f"{rank} of {suit}"
+         cards.append(card)
+
+print(f"Ranks: {ranks}")
+print(f"Suits: {suits}")
+print(f"Cards: {cards}")
+print(f"Total pairings: {len(cards)}")

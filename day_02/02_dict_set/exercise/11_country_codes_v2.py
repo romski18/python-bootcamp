@@ -6,3 +6,4 @@ country_codes = {
 
 # TODO: Print the country for the given country code
 country_code = input("Enter country code: ")
+print(country_codes[country_code])
