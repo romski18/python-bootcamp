@@ -16,7 +16,21 @@
     </header>
     <main>
         <h2>Accounts</h2>
-        <!-- TODO: a table with one row per account: Number, Owner (a link to its page), Balance, and a status tag -->
+<table>
+    <tr>
+        <th>Number</th>
+        <th>Owner</th>
+        <th>Balance</th>
+    </tr>
+    {% for account in accounts %}
+    <tr>
+        <td>{{ account.account_number }}</td>
+        <td><a href="/accounts/{{ account.account_number }}">{{ account.owner }}</a></td>
+        <td>{{ account.balance }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
     </main>
 </body>
 </html>

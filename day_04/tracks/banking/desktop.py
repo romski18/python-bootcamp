@@ -68,6 +68,7 @@ class Bank:
     def __init__(self):
         self.items = []
 
+#need this
     def add(self, account):
         if self.find(account.account_number) is not None:
             raise ValueError("Account already exists")
@@ -92,12 +93,13 @@ class Bank:
 
         self.items.remove(account)
 
-
+#need thissssss
 def create_sample_bank():
     bank = Bank()
     bank.add(SavingsAccount("A001", "Ana Reyes", 5000))
     bank.add(CurrentAccount("A002", "Ben Cruz", 1200))
     bank.add(SavingsAccount("A003", "Carla Diaz", 0))
+    bank.add(SavingsAccount("A007", "Romzzz", 10000000))
     return bank
 
 

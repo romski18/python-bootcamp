@@ -12,3 +12,4 @@ def test_square_negative():
 
 def test_square_zero():
     assert square(0) == 0
+

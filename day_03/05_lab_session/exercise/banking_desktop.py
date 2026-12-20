@@ -159,7 +159,7 @@ class BankingApp:
 
     def show_selected(self):
         # TODO: Show the selected account's owner, number, balance, and withdrawal fee
-        pass
+        if self.account_list.value =
 
     def refresh(self):
         selected = self.account_list.value
@@ -174,6 +174,8 @@ class BankingApp:
 
     def deposit(self):
         # TODO: Read the amount, call deposit(), show any ValueError with app.error()
+
+
         self.refresh()
 
     def withdraw(self):
